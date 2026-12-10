@@ -1,0 +1,12 @@
+{
+  "status": "NOT_EXECUTED",
+  "classification": "DEVELOPMENT_ONLY",
+  "source_commit": null,
+  "command": null,
+  "environment": null,
+  "input_sha256": null,
+  "output_sha256": null,
+  "exit_status": null,
+  "verification_status": "NOT_ESTABLISHED",
+  "scientific_acceptance": "NOT_ESTABLISHED"
+}

@@ -1,0 +1,3 @@
+# EGAR repository guidance
+
+Read README.md, docs/architecture.md, docs/limitations.md, docs/validation.md and LICENSING.md before editing. This project is a bounded teaching prototype and technical writing series, not an active paper or patent research program. Preserve negative results and distinguish actual execution, reference verification and scientific claims. Use synthetic data only; never include sensitive inputs, credentials or private research history. Record exact revision, environment, command and limits when reporting validation. No production security or distributed exactly-once claim. CI is manual and bounded; do not run it without the maintainer's approval. Respect licensing scope and attribution; do not silently replace historical results.

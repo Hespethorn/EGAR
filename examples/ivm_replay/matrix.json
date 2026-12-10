@@ -1,0 +1,42 @@
+{
+  "classification": "DEVELOPMENT_ONLY",
+  "scope": "R08 specialization: one fixed complete positive SUFF norm, all active members have valid raw, exact positive confirmed contribution, valid mandatory analysis; only explicit independence J varies. K=(1,0,0) for n>=2. Arbitrary undirected J in Y/N/? (same-unit excluded by distinct units).",
+  "sizes": [
+    8,
+    32,
+    128
+  ],
+  "trajectories": [
+    "non_witness_flip",
+    "unknown_insert_restore",
+    "witness_loss_replace",
+    "last_witness_loss_restore",
+    "no_op"
+  ],
+  "expected": {
+    "comparison": "every snapshot K,U and every output delta identical; W separate explicit tuple relation",
+    "consumer": {
+      "non_witness_flip": "unchanged",
+      "unknown_insert_restore": "reopen then satisfy",
+      "witness_loss_replace": "unchanged",
+      "last_witness_loss_restore": "reopen then satisfy",
+      "no_op": "unchanged"
+    }
+  },
+  "hypothesis": "certificate only avoids a witness search when stored witness survives; generic indexed EXISTS has same certificate. Count IVM may do O(1) local update under same information; no presupposed EG advantage.",
+  "costs": [
+    "initial pair reads",
+    "event pair reads",
+    "aggregate updates",
+    "witness replacement lookup",
+    "consumer output changes",
+    "explicit W tuple changes"
+  ],
+  "exclusions": [
+    "no timings",
+    "no full R08 raw/receipt or trace equivalence",
+    "no general DBSP/Datalog engine run",
+    "no DEV-06 acceptance"
+  ],
+  "construction": "Start with pair (0,1) and (0,2) Y, all other pairs N. For each independent trajectory reset. Non-witness flip (1,2) N->Y->N. Unknown insert (1,2) N->?->N. Witness loss (0,1) Y->N->Y while (0,2) remains Y. Last witness loss remove (0,1) then (0,2), restore (0,1), then (0,2). No-op (1,2) N->N. Observed outputs only after each atomic single change; initial input and output equal. Full W includes confirmed/possible pairs. Compare all three paths and separate W delta oracle."
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "classification": "DEVELOPMENT_ONLY",
+  "status": "OWNER_REPORTED_PASS",
+  "source": "Maintainer terminal excerpt from a historical preparation snapshot; private commit identifier omitted",
+  "environment": {
+    "python": "3.10.12",
+    "sqlite": "3.37.2",
+    "git": "NOT_REPORTED",
+    "node": "NOT_REPORTED"
+  },
+  "unit_tests": {
+    "passed": 44,
+    "failed": 0,
+    "elapsed_seconds": 1.665
+  },
+  "local_example": "VERIFIED",
+  "sqlite": {
+    "trajectories": 15,
+    "events": 33,
+    "passed": 15,
+    "failed": 0,
+    "plans": {
+      "count": [
+        "SCAN counts"
+      ],
+      "exists": [
+        "SCAN CONSTANT ROW",
+        "SCALAR SUBQUERY 1",
+        "SEARCH pair USING COVERING INDEX pair_j (j=?)",
+        "SCALAR SUBQUERY 2",
+        "SEARCH pair USING COVERING INDEX pair_j (j=?)"
+      ],
+      "scan": [
+        "SCAN pair"
+      ]
+    }
+  },
+  "report_sha256": "c330e8170767ad29ff7170d1d279a04ef64a852811a630998c35d9a9cf6fc954",
+  "limitations": [
+    "Full report bytes and raw logs not received; digest, tested_head and working_tree_clean not independently verified.",
+    "PASS marker implies built-in local link check passed if the historical verification script was executed unchanged.",
+    "No Node replay outcome reported; no new independent scientific sample or production certification."
+  ],
+  "scope": "Historical replay, not validation of the exact publication snapshot"
+}

@@ -1,0 +1,13 @@
+{
+  "claims": [
+    {
+      "id": "EXAMPLE",
+      "statement": "Replace with falsifiable claim",
+      "status": "CANDIDATE_UNVERIFIED",
+      "support": [],
+      "adverse": [],
+      "limitations": []
+    }
+  ],
+  "formal_samples": 0
+}
